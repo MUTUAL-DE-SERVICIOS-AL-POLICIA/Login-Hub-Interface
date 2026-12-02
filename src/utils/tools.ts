@@ -21,15 +21,6 @@ const tools = Object.freeze([
     path: "/persons",
   }),
   Object.freeze({
-    key: "sales",
-    resource: "sales-interface",
-    name: "VENTAS",
-    subtitle: "HERRAMIENTA TECNOLÓGICA",
-    image: "sales.png",
-    publicOriginVariable: "SALES_PUBLIC_ORIGIN",
-    path: "/",
-  }),
-  Object.freeze({
     key: "collections",
     resource: "collections-interface",
     name: "RECAUDACIONES",
